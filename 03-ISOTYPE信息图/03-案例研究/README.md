@@ -19,3 +19,16 @@
 ```
 
 只有在真实案例得到核验后才建立 CASE，不预置虚构案例。无公开再发布权限时保留官方来源链接和版权状态，不擅自复制图片。
+
+
+## 已归档的5个历史原作案例
+
+| CASE ID | 作品 | 年代 | 研究重点 |
+|---|---|---:|---|
+| [ISO-0001](./ISO-0001/分析.md) | Chart 13｜Ancient American cultures around 1500 | 1930 | 图符单位、类别编码、数量转译或图文叙事 |
+| [ISO-0002](./ISO-0002/分析.md) | Chart 45｜Development of rubber production since 1895 | 1930 | 图符单位、类别编码、数量转译或图文叙事 |
+| [ISO-0003](./ISO-0003/分析.md) | Chart 56｜Number of motor vehicles on the Earth | 1930 | 图符单位、类别编码、数量转译或图文叙事 |
+| [ISO-0004](./ISO-0004/分析.md) | Chart 92｜Infant mortality and income | 1930 | 图符单位、类别编码、数量转译或图文叙事 |
+| [ISO-0005](./ISO-0005/分析.md) | Modern Man in the Making | 1939 | 图符单位、类别编码、数量转译或图文叙事 |
+
+> 五件均为可追溯的历史原作条目。未从原图逐项核验的数值明确标注为待核验；仓库只保留图像来源链接，不擅自复制馆藏图像。
