@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="666" height="190" viewBox="0 0 666 190" role="img" aria-labelledby="t d"><title id="t">数据覆盖</title><desc id="d">REM有效61条，缺22；周期有效32条，缺51。缺失不等于0。</desc>
+<rect width="666" height="190" fill="#F5EFE2"/>
+<text x="12" y="27" font-size="23" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">数据覆盖 · 共同分母83条</text>
+<rect x="12" y="43" width="17" height="13" fill="#5E6966"/>
+<text x="37" y="56" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">有记录</text>
+<rect x="149" y="43" width="17" height="13" fill="#DAD8CF"/>
+<text x="174" y="56" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">缺失 ≠ 0</text>
+<text x="12" y="97" font-size="22" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">REM</text>
+<rect x="118" y="78" width="420" height="21" fill="#DAD8CF" data-field="REM睡眠时长_h" data-role="total" data-count="83"/>
+<rect x="118" y="78" width="308.674698795" height="21" fill="#5E6966" data-field="REM睡眠时长_h" data-role="valid" data-count="61"/>
+<text x="652" y="97" font-size="20" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">61/83</text>
+<text x="118" y="121" font-size="17" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">缺失 22 条</text>
+<text x="12" y="152" font-size="22" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">周期</text>
+<rect x="118" y="133" width="420" height="21" fill="#DAD8CF" data-field="睡眠周期_h" data-role="total" data-count="83"/>
+<rect x="118" y="133" width="161.927710843" height="21" fill="#5E6966" data-field="睡眠周期_h" data-role="valid" data-count="32"/>
+<text x="652" y="152" font-size="20" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">32/83</text>
+<text x="118" y="176" font-size="17" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">缺失 51 条</text>
+</svg>

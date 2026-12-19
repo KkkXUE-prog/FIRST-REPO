@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="182" viewBox="0 0 1250 182" role="img" aria-labelledby="t d"><title id="t">83条睡眠时长分布</title><desc id="d">每点一个动物记录；横轴是小时；纵向仅避免点重叠。</desc>
+<rect width="1250" height="182" fill="#F5EFE2"/>
+<text x="12" y="26" font-size="24" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">83条记录的睡眠时长分布</text>
+<text x="1220" y="26" font-size="22" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="end">均值 10.43 h</text>
+<text x="12" y="58" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">1点=1条</text>
+<text x="12" y="85" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">纵向仅避让</text>
+<circle cx="255.25" cy="120" r="5" fill="#263D3B" data-record="M030" data-value="1.9"/>
+<circle cx="285.25" cy="120" r="5" fill="#263D3B" data-record="M031" data-value="2.7"/>
+<circle cx="292.75" cy="108" r="5" fill="#263D3B" data-record="M023" data-value="2.9"/>
+<circle cx="296.5" cy="96" r="5" fill="#263D3B" data-record="M010" data-value="3.0"/>
+<circle cx="300.25" cy="120" r="5" fill="#263D3B" data-record="M024" data-value="3.1"/>
+<circle cx="307.75" cy="108" r="5" fill="#263D3B" data-record="M036" data-value="3.3"/>
+<circle cx="315.25" cy="120" r="5" fill="#263D3B" data-record="M059" data-value="3.5"/>
+<circle cx="326.5" cy="108" r="5" fill="#263D3B" data-record="M049" data-value="3.8"/>
+<circle cx="330.25" cy="120" r="5" fill="#263D3B" data-record="M021" data-value="3.9"/>
+<circle cx="334" cy="96" r="5" fill="#263D3B" data-record="M005" data-value="4.0"/>
+<circle cx="349" cy="120" r="5" fill="#263D3B" data-record="M077" data-value="4.4"/>
+<circle cx="379" cy="120" r="5" fill="#263D3B" data-record="M080" data-value="5.2"/>
+<circle cx="382.75" cy="108" r="5" fill="#263D3B" data-record="M011" data-value="5.3"/>
+<circle cx="382.75" cy="96" r="5" fill="#263D3B" data-record="M019" data-value="5.3"/>
+<circle cx="386.5" cy="84" r="5" fill="#263D3B" data-record="M063" data-value="5.4"/>
+<circle cx="394" cy="120" r="5" fill="#263D3B" data-record="M060" data-value="5.6"/>
+<circle cx="416.5" cy="120" r="5" fill="#263D3B" data-record="M032" data-value="6.2"/>
+<circle cx="420.25" cy="108" r="5" fill="#263D3B" data-record="M033" data-value="6.3"/>
+<circle cx="420.25" cy="96" r="5" fill="#263D3B" data-record="M081" data-value="6.3"/>
+<circle cx="446.5" cy="120" r="5" fill="#263D3B" data-record="M008" data-value="7.0"/>
+<circle cx="472.75" cy="120" r="5" fill="#263D3B" data-record="M046" data-value="7.7"/>
+<circle cx="484" cy="108" r="5" fill="#263D3B" data-record="M034" data-value="8.0"/>
+<circle cx="495.25" cy="120" r="5" fill="#263D3B" data-record="M016" data-value="8.3"/>
+<circle cx="499" cy="108" r="5" fill="#263D3B" data-record="M048" data-value="8.4"/>
+<circle cx="499" cy="96" r="5" fill="#263D3B" data-record="M067" data-value="8.4"/>
+<circle cx="506.5" cy="84" r="5" fill="#263D3B" data-record="M075" data-value="8.6"/>
+<circle cx="510.25" cy="120" r="5" fill="#263D3B" data-record="M007" data-value="8.7"/>
+<circle cx="510.25" cy="72" r="5" fill="#263D3B" data-record="M065" data-value="8.7"/>
+<circle cx="517.75" cy="108" r="5" fill="#263D3B" data-record="M079" data-value="8.9"/>
+<circle cx="525.25" cy="120" r="5" fill="#263D3B" data-record="M017" data-value="9.1"/>
+<circle cx="525.25" cy="96" r="5" fill="#263D3B" data-record="M074" data-value="9.1"/>
+<circle cx="536.5" cy="108" r="5" fill="#263D3B" data-record="M012" data-value="9.4"/>
+<circle cx="536.5" cy="84" r="5" fill="#263D3B" data-record="M054" data-value="9.4"/>
+<circle cx="540.25" cy="120" r="5" fill="#263D3B" data-record="M035" data-value="9.5"/>
+<circle cx="544" cy="96" r="5" fill="#263D3B" data-record="M066" data-value="9.6"/>
+<circle cx="547.75" cy="72" r="5" fill="#263D3B" data-record="M050" data-value="9.7"/>
+<circle cx="551.5" cy="108" r="5" fill="#263D3B" data-record="M029" data-value="9.8"/>
+<circle cx="551.5" cy="84" r="5" fill="#263D3B" data-record="M083" data-value="9.8"/>
+<circle cx="559" cy="120" r="5" fill="#263D3B" data-record="M013" data-value="10.0"/>
+<circle cx="562.75" cy="96" r="5" fill="#263D3B" data-record="M009" data-value="10.1"/>
+<circle cx="562.75" cy="72" r="5" fill="#263D3B" data-record="M025" data-value="10.1"/>
+<circle cx="562.75" cy="60" r="5" fill="#263D3B" data-record="M038" data-value="10.1"/>
+<circle cx="570.25" cy="108" r="5" fill="#263D3B" data-record="M015" data-value="10.3"/>
+<circle cx="570.25" cy="84" r="5" fill="#263D3B" data-record="M055" data-value="10.3"/>
+<circle cx="574" cy="120" r="5" fill="#263D3B" data-record="M052" data-value="10.4"/>
+<circle cx="581.5" cy="96" r="5" fill="#263D3B" data-record="M069" data-value="10.6"/>
+<circle cx="592.75" cy="120" r="5" fill="#263D3B" data-record="M026" data-value="10.9"/>
+<circle cx="596.5" cy="108" r="5" fill="#263D3B" data-record="M045" data-value="11.0"/>
+<circle cx="596.5" cy="96" r="5" fill="#263D3B" data-record="M056" data-value="11.0"/>
+<circle cx="600.25" cy="84" r="5" fill="#263D3B" data-record="M061" data-value="11.1"/>
+<circle cx="607.75" cy="120" r="5" fill="#263D3B" data-record="M068" data-value="11.3"/>
+<circle cx="615.25" cy="108" r="5" fill="#263D3B" data-record="M057" data-value="11.5"/>
+<circle cx="637.75" cy="120" r="5" fill="#263D3B" data-record="M001" data-value="12.1"/>
+<circle cx="652.75" cy="120" r="5" fill="#263D3B" data-record="M014" data-value="12.5"/>
+<circle cx="652.75" cy="108" r="5" fill="#263D3B" data-record="M028" data-value="12.5"/>
+<circle cx="652.75" cy="96" r="5" fill="#263D3B" data-record="M042" data-value="12.5"/>
+<circle cx="652.75" cy="84" r="5" fill="#263D3B" data-record="M082" data-value="12.5"/>
+<circle cx="664" cy="72" r="5" fill="#263D3B" data-record="M041" data-value="12.8"/>
+<circle cx="664" cy="60" r="5" fill="#263D3B" data-record="M073" data-value="12.8"/>
+<circle cx="671.5" cy="120" r="5" fill="#263D3B" data-record="M064" data-value="13.0"/>
+<circle cx="690.25" cy="120" r="5" fill="#263D3B" data-record="M053" data-value="13.5"/>
+<circle cx="697.75" cy="108" r="5" fill="#263D3B" data-record="M058" data-value="13.7"/>
+<circle cx="701.5" cy="96" r="5" fill="#263D3B" data-record="M071" data-value="13.8"/>
+<circle cx="716.5" cy="120" r="5" fill="#263D3B" data-record="M039" data-value="14.2"/>
+<circle cx="720.25" cy="108" r="5" fill="#263D3B" data-record="M040" data-value="14.3"/>
+<circle cx="724" cy="96" r="5" fill="#263D3B" data-record="M003" data-value="14.4"/>
+<circle cx="724" cy="84" r="5" fill="#263D3B" data-record="M006" data-value="14.4"/>
+<circle cx="727.75" cy="72" r="5" fill="#263D3B" data-record="M047" data-value="14.5"/>
+<circle cx="731.5" cy="120" r="5" fill="#263D3B" data-record="M044" data-value="14.6"/>
+<circle cx="742.75" cy="108" r="5" fill="#263D3B" data-record="M004" data-value="14.9"/>
+<circle cx="742.75" cy="96" r="5" fill="#263D3B" data-record="M027" data-value="14.9"/>
+<circle cx="769" cy="120" r="5" fill="#263D3B" data-record="M078" data-value="15.6"/>
+<circle cx="776.5" cy="108" r="5" fill="#263D3B" data-record="M051" data-value="15.8"/>
+<circle cx="776.5" cy="96" r="5" fill="#263D3B" data-record="M076" data-value="15.8"/>
+<circle cx="780.25" cy="84" r="5" fill="#263D3B" data-record="M072" data-value="15.9"/>
+<circle cx="806.5" cy="120" r="5" fill="#263D3B" data-record="M070" data-value="16.6"/>
+<circle cx="821.5" cy="120" r="5" fill="#263D3B" data-record="M002" data-value="17.0"/>
+<circle cx="836.5" cy="120" r="5" fill="#263D3B" data-record="M018" data-value="17.4"/>
+<circle cx="859" cy="120" r="5" fill="#263D3B" data-record="M020" data-value="18.0"/>
+<circle cx="862.75" cy="108" r="5" fill="#263D3B" data-record="M062" data-value="18.1"/>
+<circle cx="911.5" cy="120" r="5" fill="#263D3B" data-record="M037" data-value="19.4"/>
+<circle cx="922.75" cy="108" r="5" fill="#263D3B" data-record="M022" data-value="19.7"/>
+<circle cx="930.25" cy="120" r="5" fill="#263D3B" data-record="M043" data-value="19.9"/>
+<line x1="184" y1="140" x2="1084" y2="140" stroke="#5E6966" stroke-width="1.2"/>
+<line x1="184" y1="140" x2="184" y2="145" stroke="#5E6966" stroke-width="1.2"/>
+<text x="184" y="165" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">0</text>
+<line x1="409" y1="140" x2="409" y2="145" stroke="#5E6966" stroke-width="1.2"/>
+<text x="409" y="165" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">6</text>
+<line x1="634" y1="140" x2="634" y2="145" stroke="#5E6966" stroke-width="1.2"/>
+<text x="634" y="165" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">12</text>
+<line x1="859" y1="140" x2="859" y2="145" stroke="#5E6966" stroke-width="1.2"/>
+<text x="859" y="165" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">18</text>
+<line x1="1084" y1="140" x2="1084" y2="145" stroke="#5E6966" stroke-width="1.2"/>
+<text x="1084" y="165" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">24</text>
+<text x="1099" y="165" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">h</text>
+</svg>

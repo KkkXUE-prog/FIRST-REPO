@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="666" height="265" viewBox="0 0 666 265" role="img" aria-labelledby="t d"><title id="t">REM睡眠绝对时长</title><desc id="d">两记录比较；REM和其余睡眠互斥；百分比以各自总睡眠为分母。</desc>
+<rect width="666" height="265" fill="#F5EFE2"/>
+<text x="12" y="26" font-size="23" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">绝对时长 · 共同0–24 h尺度</text>
+<text x="12" y="78" font-size="22" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">小棕蝠</text>
+<rect x="142" y="55" width="389.708333333" height="24" fill="#C6C6BA" data-record="M043" data-role="total" data-value="19.9" data-den="24"/>
+<rect x="142" y="55" width="39.166666667" height="24" fill="#365B73" data-record="M043" data-role="rem" data-value="2.0" data-den="24"/>
+<text x="142" y="103" font-size="22" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">2.0 / 19.9 h</text>
+<text x="12" y="147" font-size="22" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">人类</text>
+<rect x="142" y="124" width="156.666666667" height="24" fill="#C6C6BA" data-record="M034" data-role="total" data-value="8.0" data-den="24"/>
+<rect x="142" y="124" width="37.208333333" height="24" fill="#365B73" data-record="M034" data-role="rem" data-value="1.9" data-den="24"/>
+<text x="142" y="172" font-size="22" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">1.9 / 8.0 h</text>
+<line x1="142" y1="189" x2="612" y2="189" stroke="#5E6966" stroke-width="1.2"/>
+<line x1="142" y1="189" x2="142" y2="194" stroke="#5E6966" stroke-width="1.2"/>
+<text x="142" y="214" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">0</text>
+<line x1="259.5" y1="189" x2="259.5" y2="194" stroke="#5E6966" stroke-width="1.2"/>
+<text x="259.5" y="214" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">6</text>
+<line x1="377" y1="189" x2="377" y2="194" stroke="#5E6966" stroke-width="1.2"/>
+<text x="377" y="214" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">12</text>
+<line x1="494.5" y1="189" x2="494.5" y2="194" stroke="#5E6966" stroke-width="1.2"/>
+<text x="494.5" y="214" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">18</text>
+<line x1="612" y1="189" x2="612" y2="194" stroke="#5E6966" stroke-width="1.2"/>
+<text x="612" y="214" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">24</text>
+<text x="627" y="214" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">h</text>
+<rect x="12" y="239" width="17" height="13" fill="#365B73"/>
+<text x="37" y="252" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">REM</text>
+<rect x="170" y="239" width="17" height="13" fill="#C6C6BA"/>
+<text x="195" y="252" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">其余睡眠</text>
+</svg>

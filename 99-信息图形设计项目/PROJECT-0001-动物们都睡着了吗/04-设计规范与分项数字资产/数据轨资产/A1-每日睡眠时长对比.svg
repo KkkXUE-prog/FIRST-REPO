@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="320" viewBox="0 0 1250 320" role="img" aria-labelledby="t d"><title id="t">每日睡眠总量比较</title><desc id="d">三条案例记录；共同24小时分母；非实际入睡、醒来钟点。</desc>
+<rect width="1250" height="320" fill="#F5EFE2"/>
+<rect x="184" y="11" width="17" height="13" fill="#263D3B"/>
+<text x="209" y="24" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">睡眠</text>
+<rect x="310" y="11" width="17" height="13" fill="#C6C6BA"/>
+<text x="335" y="24" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">24小时中剩余时间</text>
+<text x="1214" y="24" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="end">睡眠占全天</text>
+<text x="12" y="76" font-size="25" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">小棕蝠</text>
+<text x="12" y="105" font-size="25" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">19.9 h</text>
+<rect x="184" y="61" width="900" height="34" fill="#C6C6BA" data-record="M043" data-role="day_total" data-total="24"/>
+<rect x="184" y="61" width="746.25" height="34" fill="#263D3B" data-record="M043" data-role="sleep" data-value="19.9"/>
+<text x="1214" y="86" font-size="24" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">82.9%</text>
+<text x="12" y="154" font-size="25" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">人类</text>
+<text x="12" y="183" font-size="25" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">8.0 h</text>
+<rect x="184" y="139" width="900" height="34" fill="#C6C6BA" data-record="M034" data-role="day_total" data-total="24"/>
+<rect x="184" y="139" width="300" height="34" fill="#263D3B" data-record="M034" data-role="sleep" data-value="8.0"/>
+<text x="1214" y="164" font-size="24" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">33.3%</text>
+<text x="12" y="232" font-size="25" fill="#263D3B" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="700" text-anchor="start">长颈鹿</text>
+<text x="12" y="261" font-size="25" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">1.9 h</text>
+<rect x="184" y="217" width="900" height="34" fill="#C6C6BA" data-record="M030" data-role="day_total" data-total="24"/>
+<rect x="184" y="217" width="71.25" height="34" fill="#263D3B" data-record="M030" data-role="sleep" data-value="1.9"/>
+<text x="1214" y="242" font-size="24" fill="#263D3B" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">7.9%</text>
+<line x1="184" y1="278" x2="1084" y2="278" stroke="#5E6966" stroke-width="1.2"/>
+<line x1="184" y1="278" x2="184" y2="283" stroke="#5E6966" stroke-width="1.2"/>
+<text x="184" y="303" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">0</text>
+<line x1="409" y1="278" x2="409" y2="283" stroke="#5E6966" stroke-width="1.2"/>
+<text x="409" y="303" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">6</text>
+<line x1="634" y1="278" x2="634" y2="283" stroke="#5E6966" stroke-width="1.2"/>
+<text x="634" y="303" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">12</text>
+<line x1="859" y1="278" x2="859" y2="283" stroke="#5E6966" stroke-width="1.2"/>
+<text x="859" y="303" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">18</text>
+<line x1="1084" y1="278" x2="1084" y2="283" stroke="#5E6966" stroke-width="1.2"/>
+<text x="1084" y="303" font-size="18" fill="#5E6966" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle">24</text>
+<text x="1099" y="303" font-size="18" fill="#5E6966" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-weight="400" text-anchor="start">h</text>
+</svg>
