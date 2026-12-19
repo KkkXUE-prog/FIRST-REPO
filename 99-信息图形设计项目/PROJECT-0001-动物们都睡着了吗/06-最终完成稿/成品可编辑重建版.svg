@@ -256,7 +256,7 @@
 <circle cx="691.258" cy="871.798" r="3.5" fill="#F4EAD3"/>
 <text x="684.817" y="862.881" fill="#F4EAD3" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="19" text-anchor="end" transform="rotate(414.157 684.817 862.881)" dominant-baseline="middle">长颈鹿 1.9</text>
 <circle cx="691.2578164988595" cy="871.7980128108474" r="9" stroke="#F4EAD3" stroke-width="2.5" fill="none"/>
-<path d="M 1083.971 593.332 A 581.7518072289156 581.7518072289156 0 1 1 1083.051 1687.002" stroke="#F4EAD3" stroke-width="2.5" fill="none" stroke-dasharray="8 6"/>
+<path d="M 1083.971 593.332 A 581.7518072289156 581.7518072289156 0 0 1 1083.051 1687.002" stroke="#F4EAD3" stroke-width="2.5" fill="none" stroke-dasharray="8 6"/>
 <line x1="878" y1="865.0" x2="893" y2="865.0" stroke="#B2C4BE" stroke-width="1" />
 <text x="902" y="872.0" fill="#B2C4BE" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="18" text-anchor="start" >0h</text>
 <line x1="878" y1="718.0" x2="893" y2="718.0" stroke="#B2C4BE" stroke-width="1" />
@@ -328,7 +328,8 @@
 <text x="80" y="1760" fill="#B2C4BE" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="20" text-anchor="start" >小棕蝠约为长颈鹿的</text>
 <text x="80" y="1795" fill="#F4EAD3" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="26" text-anchor="start" >10.5 倍</text>
 <line x1="80" y1="1942" x2="1760" y2="1942" stroke="#B2C4BE" stroke-width="1" />
-<text x="80" y="1981" fill="#F4EAD3" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="20" text-anchor="start" >读图：扇条径向长度为睡眠小时数，颜色为原始食性分类；白色虚线为全部83条记录的均值。</text>
+<text x="80" y="1981" fill="#F4EAD3" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="20" text-anchor="start" >读图：扇条径向长度为睡眠小时数，颜色为原始食性分类；白色虚线为83条记录的均值；未知食性7条不计入四组均值。</text>
 <text x="80" y="2010" fill="#B2C4BE" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="19" text-anchor="start" >数据来源：ggplot2::msleep（Savage &amp; West, 2007）｜ggplot2.tidyverse.org/reference/msleep.html</text>
 <text x="80" y="2037" fill="#B2C4BE" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="18" text-anchor="start" >注：记录不完全等同于独立物种；中文名为显示译名，睡眠数据仅代表原始数据集。</text>
+<text x="1760" y="2037" fill="#B2C4BE" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="18" text-anchor="end">设计：马笑语 · 3230608203</text>
 </svg>
