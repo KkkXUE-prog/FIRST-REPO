@@ -1,0 +1,84 @@
+record_id,动物中文名,动物英文原名,属名原值,食性代码,食性标签,目原值,目中文,保护状态代码,保护状态标签,总睡眠时长_h,REM睡眠时长_h,睡眠周期_h,清醒时长_h,脑重_kg,体重_kg
+M001,猎豹,Cheetah,Acinonyx,carni,肉食,Carnivora,食肉目,lc,无危,12.1,NA,NA,11.9,NA,50
+M002,夜猴,Owl monkey,Aotus,omni,杂食,Primates,灵长目,NA,资料缺失,17,1.8,NA,7,0.0155,0.48
+M003,山河狸,Mountain beaver,Aplodontia,herbi,植食,Rodentia,啮齿目,nt,近危,14.4,2.4,NA,9.6,NA,1.35
+M004,大短尾鼩,Greater short-tailed shrew,Blarina,omni,杂食,Soricomorpha,鼩形目,lc,无危,14.9,2.3,0.133333333,9.1,0.00029,0.019
+M005,牛,Cow,Bos,herbi,植食,Artiodactyla,偶蹄目,domesticated,驯化（原始类别）,4,0.7,0.666666667,20,0.423,600
+M006,三趾树懒,Three-toed sloth,Bradypus,herbi,植食,Pilosa,披毛目,NA,资料缺失,14.4,2.2,0.766666667,9.6,NA,3.85
+M007,北方海狗,Northern fur seal,Callorhinus,carni,肉食,Carnivora,食肉目,vu,易危,8.7,1.4,0.383333333,15.3,NA,20.49
+M008,黄昏鼠,Vesper mouse,Calomys,NA,资料缺失,Rodentia,啮齿目,NA,资料缺失,7,NA,NA,17,NA,0.045
+M009,犬,Dog,Canis,carni,肉食,Carnivora,食肉目,domesticated,驯化（原始类别）,10.1,2.9,0.333333333,13.9,0.07,14
+M010,狍,Roe deer,Capreolus,herbi,植食,Artiodactyla,偶蹄目,lc,无危,3,NA,NA,21,0.0982,14.8
+M011,山羊,Goat,Capri,herbi,植食,Artiodactyla,偶蹄目,lc,无危,5.3,0.6,NA,18.7,0.115,33.5
+M012,豚鼠,Guinea pig,Cavis,herbi,植食,Rodentia,啮齿目,domesticated,驯化（原始类别）,9.4,0.8,0.216666667,14.6,0.0055,0.728
+M013,绿猴,Grivet,Cercopithecus,omni,杂食,Primates,灵长目,lc,无危,10,0.7,NA,14,NA,4.75
+M014,毛丝鼠,Chinchilla,Chinchilla,herbi,植食,Rodentia,啮齿目,domesticated,驯化（原始类别）,12.5,1.5,0.116666667,11.5,0.0064,0.42
+M015,星鼻鼹,Star-nosed mole,Condylura,omni,杂食,Soricomorpha,鼩形目,lc,无危,10.3,2.2,NA,13.7,0.001,0.06
+M016,非洲巨颊囊鼠,African giant pouched rat,Cricetomys,omni,杂食,Rodentia,啮齿目,NA,资料缺失,8.3,2,NA,15.7,0.0066,1
+M017,小短尾鼩,Lesser short-tailed shrew,Cryptotis,omni,杂食,Soricomorpha,鼩形目,lc,无危,9.1,1.4,0.15,14.9,0.00014,0.005
+M018,长鼻犰狳,Long-nosed armadillo,Dasypus,carni,肉食,Cingulata,有甲目,lc,无危,17.4,3.1,0.383333333,6.6,0.0108,3.5
+M019,树蹄兔,Tree hyrax,Dendrohyrax,herbi,植食,Hyracoidea,蹄兔目,lc,无危,5.3,0.5,NA,18.7,0.0123,2.95
+M020,北美负鼠,North American Opossum,Didelphis,omni,杂食,Didelphimorphia,负鼠目,lc,无危,18,4.9,0.333333333,6,0.0063,1.7
+M021,亚洲象,Asian elephant,Elephas,herbi,植食,Proboscidea,长鼻目,en,濒危,3.9,NA,NA,20.1,4.603,2547
+M022,大棕蝠,Big brown bat,Eptesicus,insecti,食虫,Chiroptera,翼手目,lc,无危,19.7,3.9,0.116666667,4.3,3e-04,0.023
+M023,马,Horse,Equus,herbi,植食,Perissodactyla,奇蹄目,domesticated,驯化（原始类别）,2.9,0.6,1,21.1,0.655,521
+M024,驴,Donkey,Equus,herbi,植食,Perissodactyla,奇蹄目,domesticated,驯化（原始类别）,3.1,0.4,NA,20.9,0.419,187
+M025,欧洲刺猬,European hedgehog,Erinaceus,omni,杂食,Erinaceomorpha,猬形目,lc,无危,10.1,3.5,0.283333333,13.9,0.0035,0.77
+M026,赤猴,Patas monkey,Erythrocebus,omni,杂食,Primates,灵长目,lc,无危,10.9,1.1,NA,13.1,0.115,10
+M027,西部花栗鼠,Western american chipmunk,Eutamias,herbi,植食,Rodentia,啮齿目,NA,资料缺失,14.9,NA,NA,9.1,NA,0.071
+M028,家猫,Domestic cat,Felis,carni,肉食,Carnivora,食肉目,domesticated,驯化（原始类别）,12.5,3.2,0.416666667,11.5,0.0256,3.3
+M029,婴猴,Galago,Galago,omni,杂食,Primates,灵长目,NA,资料缺失,9.8,1.1,0.55,14.2,0.005,0.2
+M030,长颈鹿,Giraffe,Giraffa,herbi,植食,Artiodactyla,偶蹄目,cd,保育依赖（历史分类）,1.9,0.4,NA,22.1,NA,899.995
+M031,领航鲸,Pilot whale,Globicephalus,carni,肉食,Cetacea,鲸目,cd,保育依赖（历史分类）,2.7,0.1,NA,21.35,NA,800
+M032,灰海豹,Gray seal,Haliochoerus,carni,肉食,Carnivora,食肉目,lc,无危,6.2,1.5,NA,17.8,0.325,85
+M033,灰蹄兔,Gray hyrax,Heterohyrax,herbi,植食,Hyracoidea,蹄兔目,lc,无危,6.3,0.6,NA,17.7,0.01227,2.625
+M034,人类,Human,Homo,omni,杂食,Primates,灵长目,NA,资料缺失,8,1.9,1.5,16,1.32,62
+M035,獴狐猴,Mongoose lemur,Lemur,herbi,植食,Primates,灵长目,vu,易危,9.5,0.9,NA,14.5,NA,1.67
+M036,非洲象,African elephant,Loxodonta,herbi,植食,Proboscidea,长鼻目,vu,易危,3.3,NA,NA,20.7,5.712,6654
+M037,厚尾负鼠,Thick-tailed opposum,Lutreolina,carni,肉食,Didelphimorphia,负鼠目,lc,无危,19.4,6.6,NA,4.6,NA,0.37
+M038,猕猴,Macaque,Macaca,omni,杂食,Primates,灵长目,NA,资料缺失,10.1,1.2,0.75,13.9,0.179,6.8
+M039,蒙古沙鼠,Mongolian gerbil,Meriones,herbi,植食,Rodentia,啮齿目,lc,无危,14.2,1.9,NA,9.8,NA,0.053
+M040,金黄仓鼠,Golden hamster,Mesocricetus,herbi,植食,Rodentia,啮齿目,en,濒危,14.3,3.1,0.2,9.7,0.001,0.12
+M041,田鼠,Vole,Microtus,herbi,植食,Rodentia,啮齿目,NA,资料缺失,12.8,NA,NA,11.2,NA,0.035
+M042,家鼠,House mouse,Mus,herbi,植食,Rodentia,啮齿目,nt,近危,12.5,1.4,0.183333333,11.5,4e-04,0.022
+M043,小棕蝠,Little brown bat,Myotis,insecti,食虫,Chiroptera,翼手目,NA,资料缺失,19.9,2,0.2,4.1,0.00025,0.01
+M044,圆尾麝鼠,Round-tailed muskrat,Neofiber,herbi,植食,Rodentia,啮齿目,nt,近危,14.6,NA,NA,9.4,NA,0.266
+M045,懒猴,Slow loris,Nyctibeus,carni,肉食,Primates,灵长目,NA,资料缺失,11,NA,NA,13,0.0125,1.4
+M046,八齿鼠,Degu,Octodon,herbi,植食,Rodentia,啮齿目,lc,无危,7.7,0.9,NA,16.3,NA,0.21
+M047,北方蚱蜢鼠,Northern grasshopper mouse,Onychomys,carni,肉食,Rodentia,啮齿目,lc,无危,14.5,NA,NA,9.5,NA,0.028
+M048,兔,Rabbit,Oryctolagus,herbi,植食,Lagomorpha,兔形目,domesticated,驯化（原始类别）,8.4,0.9,0.416666667,15.6,0.0121,2.5
+M049,绵羊,Sheep,Ovis,herbi,植食,Artiodactyla,偶蹄目,domesticated,驯化（原始类别）,3.8,0.6,NA,20.2,0.175,55.5
+M050,黑猩猩,Chimpanzee,Pan,omni,杂食,Primates,灵长目,NA,资料缺失,9.7,1.4,1.416666667,14.3,0.44,52.2
+M051,虎,Tiger,Panthera,carni,肉食,Carnivora,食肉目,en,濒危,15.8,NA,NA,8.2,NA,162.564
+M052,美洲豹,Jaguar,Panthera,carni,肉食,Carnivora,食肉目,nt,近危,10.4,NA,NA,13.6,0.157,100
+M053,狮,Lion,Panthera,carni,肉食,Carnivora,食肉目,vu,易危,13.5,NA,NA,10.5,NA,161.499
+M054,狒狒,Baboon,Papio,omni,杂食,Primates,灵长目,NA,资料缺失,9.4,1,0.666666667,14.6,0.18,25.235
+M055,沙漠刺猬,Desert hedgehog,Paraechinus,NA,资料缺失,Erinaceomorpha,猬形目,lc,无危,10.3,2.7,NA,13.7,0.0024,0.55
+M056,波托猴,Potto,Perodicticus,omni,杂食,Primates,灵长目,lc,无危,11,NA,NA,13,NA,1.1
+M057,鹿鼠,Deer mouse,Peromyscus,NA,资料缺失,Rodentia,啮齿目,NA,资料缺失,11.5,NA,NA,12.5,NA,0.021
+M058,袋貂,Phalanger,Phalanger,NA,资料缺失,Diprotodontia,双门齿目,NA,资料缺失,13.7,1.8,NA,10.3,0.0114,1.62
+M059,里海海豹,Caspian seal,Phoca,carni,肉食,Carnivora,食肉目,vu,易危,3.5,0.4,NA,20.5,NA,86
+M060,普通鼠海豚,Common porpoise,Phocoena,carni,肉食,Cetacea,鲸目,vu,易危,5.6,NA,NA,18.45,NA,53.18
+M061,鼠袋鼠,Potoroo,Potorous,herbi,植食,Diprotodontia,双门齿目,NA,资料缺失,11.1,1.5,NA,12.9,NA,1.1
+M062,巨犰狳,Giant armadillo,Priodontes,insecti,食虫,Cingulata,有甲目,en,濒危,18.1,6.1,NA,5.9,0.081,60
+M063,岩蹄兔,Rock hyrax,Procavia,NA,资料缺失,Hyracoidea,蹄兔目,lc,无危,5.4,0.5,NA,18.6,0.021,3.6
+M064,实验大鼠,Laboratory rat,Rattus,herbi,植食,Rodentia,啮齿目,lc,无危,13,2.4,0.183333333,11,0.0019,0.32
+M065,非洲条纹鼠,African striped mouse,Rhabdomys,omni,杂食,Rodentia,啮齿目,NA,资料缺失,8.7,NA,NA,15.3,NA,0.044
+M066,松鼠猴,Squirrel monkey,Saimiri,omni,杂食,Primates,灵长目,NA,资料缺失,9.6,1.4,NA,14.4,0.02,0.743
+M067,东部美洲鼹,Eastern american mole,Scalopus,insecti,食虫,Soricomorpha,鼩形目,lc,无危,8.4,2.1,0.166666667,15.6,0.0012,0.075
+M068,棉鼠,Cotton rat,Sigmodon,herbi,植食,Rodentia,啮齿目,NA,资料缺失,11.3,1.1,0.15,12.7,0.00118,0.148
+M069,鼹形鼠,Mole rat,Spalax,NA,资料缺失,Rodentia,啮齿目,NA,资料缺失,10.6,2.4,NA,13.4,0.003,0.122
+M070,北极地松鼠,Arctic ground squirrel,Spermophilus,herbi,植食,Rodentia,啮齿目,lc,无危,16.6,NA,NA,7.4,0.0057,0.92
+M071,十三纹地松鼠,Thirteen-lined ground squirrel,Spermophilus,herbi,植食,Rodentia,啮齿目,lc,无危,13.8,3.4,0.216666667,10.2,0.004,0.101
+M072,金背地松鼠,Golden-mantled ground squirrel,Spermophilus,herbi,植食,Rodentia,啮齿目,lc,无危,15.9,3,NA,8.1,NA,0.205
+M073,麝鼩,Musk shrew,Suncus,NA,资料缺失,Soricomorpha,鼩形目,NA,资料缺失,12.8,2,0.183333333,11.2,0.00033,0.048
+M074,猪,Pig,Sus,omni,杂食,Artiodactyla,偶蹄目,domesticated,驯化（原始类别）,9.1,2.4,0.5,14.9,0.18,86.25
+M075,短吻针鼹,Short-nosed echidna,Tachyglossus,insecti,食虫,Monotremata,单孔目,NA,资料缺失,8.6,NA,NA,15.4,0.025,4.5
+M076,东部花栗鼠,Eastern american chipmunk,Tamias,herbi,植食,Rodentia,啮齿目,NA,资料缺失,15.8,NA,NA,8.2,NA,0.112
+M077,巴西貘,Brazilian tapir,Tapirus,herbi,植食,Perissodactyla,奇蹄目,vu,易危,4.4,1,0.9,19.6,0.169,207.501
+M078,马岛猬,Tenrec,Tenrec,omni,杂食,Afrosoricida,非洲猬目,NA,资料缺失,15.6,2.3,NA,8.4,0.0026,0.9
+M079,树鼩,Tree shrew,Tupaia,omni,杂食,Scandentia,攀鼩目,NA,资料缺失,8.9,2.6,0.233333333,15.1,0.0025,0.104
+M080,宽吻海豚,Bottle-nosed dolphin,Tursiops,carni,肉食,Cetacea,鲸目,NA,资料缺失,5.2,NA,NA,18.8,NA,173.33
+M081,獛属动物,Genet,Genetta,carni,肉食,Carnivora,食肉目,NA,资料缺失,6.3,1.3,NA,17.7,0.0175,2
+M082,北极狐,Arctic fox,Vulpes,carni,肉食,Carnivora,食肉目,NA,资料缺失,12.5,NA,NA,11.5,0.0445,3.38
+M083,赤狐,Red fox,Vulpes,carni,肉食,Carnivora,食肉目,NA,资料缺失,9.8,2.4,0.35,14.2,0.0504,4.23
