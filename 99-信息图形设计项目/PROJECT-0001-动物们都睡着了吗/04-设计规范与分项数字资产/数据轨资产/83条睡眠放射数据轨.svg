@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1840" height="2048" viewBox="0 0 1840 2048"><title>动物们都睡着了吗？83条每日睡眠时长</title><desc>以实际基础CSV生成，内圈为0，以径向长度编码小时，以颜色编码食性。</desc><rect width="100%" height="100%" fill="#142D32"/>
+<circle cx="885" cy="1140" r="275.0" fill="none" stroke="#B2C4BE" opacity=".21" stroke-width="1.2" stroke-dasharray="3 5"/>
+<circle cx="885" cy="1140" r="422.0" fill="none" stroke="#B2C4BE" opacity=".21" stroke-width="1.2" stroke-dasharray="3 5"/>
+<circle cx="885" cy="1140" r="569.0" fill="none" stroke="#B2C4BE" opacity=".21" stroke-width="1.2" stroke-dasharray="3 5"/>
+<circle cx="885" cy="1140" r="716.0" fill="none" stroke="#B2C4BE" opacity=".21" stroke-width="1.2" stroke-dasharray="3 5"/>
+<circle cx="885" cy="1140" r="863.0" fill="none" stroke="#B2C4BE" opacity=".21" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path id="M043" data-hours="19.9" data-diet="insecti" fill="#A1C4D7" d="M 979.554 881.767 L 1180.717 332.377 A 860.060 860.060 0 0 1 1228.996 351.730 L 994.991 887.954 A 275 275 0 0 0 979.554 881.767 Z"><title>1 小棕蝠 19.9h</title></path>
+<circle cx="1205.003" cy="341.688" r="3.5" fill="#F4EAD3"/>
+<text x="1209.096" y="331.478" fill="#F4EAD3" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="19" text-anchor="start" transform="rotate(-68.157 1209.096 331.478)" dominant-baseline="middle">小棕蝠 19.9</text>
+<circle cx="1205.0030422899408" cy="341.6884965596561" r="9" stroke="#F4EAD3" stroke-width="2.5" fill="none"/>
+<path id="M022" data-hours="19.7" data-diet="insecti" fill="#A1C4D7" d="M 995.963 888.381 L 1229.664 358.444 A 854.180 854.180 0 0 1 1276.278 380.707 L 1010.970 895.549 A 275 275 0 0 0 995.963 888.381 Z"><title>2 大棕蝠 19.7h</title></path>
+<circle cx="1253.139" cy="369.223" r="3.5" fill="#F4EAD3"/>
+<text x="1257.88" y="359.297" fill="#A1C4D7" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-64.470 1257.880 359.297)" dominant-baseline="middle">大棕蝠 19.7</text>
+<path id="M037" data-hours="19.4" data-diet="carni" fill="#E9A57F" d="M 1011.913 896.037 L 1275.136 390.048 A 845.360 845.360 0 0 1 1319.756 415.003 L 1026.428 904.155 A 275 275 0 0 0 1011.913 896.037 Z"><title>3 厚尾负鼠 19.4h</title></path>
+<circle cx="1297.634" cy="402.188" r="3.5" fill="#F4EAD3"/>
+<text x="1303.004" y="392.587" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-60.783 1303.004 392.587)" dominant-baseline="middle">厚尾负鼠 19.4</text>
+<path id="M062" data-hours="18.1" data-diet="insecti" fill="#A1C4D7" d="M 1027.338 904.702 L 1302.769 449.389 A 807.140 807.140 0 0 1 1343.751 475.905 L 1041.301 913.737 A 275 275 0 0 0 1027.338 904.702 Z"><title>4 巨犰狳 18.1h</title></path>
+<circle cx="1323.461" cy="462.337" r="3.5" fill="#F4EAD3"/>
+<text x="1329.436" y="453.101" fill="#A1C4D7" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-57.096 1329.436 453.101)" dominant-baseline="middle">巨犰狳 18.1</text>
+<path id="M020" data-hours="18.0" data-diet="omni" fill="#F1CD70" d="M 1042.173 914.342 L 1344.631 480.093 A 804.200 804.200 0 0 1 1383.681 509.084 L 1055.526 924.255 A 275 275 0 0 0 1042.173 914.342 Z"><title>5 北美负鼠 18.0h</title></path>
+<circle cx="1364.375" cy="494.294" r="3.5" fill="#F4EAD3"/>
+<text x="1370.932" y="485.461" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-53.410 1370.932 485.461)" dominant-baseline="middle">北美负鼠 18.0</text>
+<path id="M018" data-hours="17.4" data-diet="carni" fill="#E9A57F" d="M 1056.358 924.915 L 1375.121 524.811 A 786.560 786.560 0 0 1 1411.412 555.563 L 1069.046 935.667 A 275 275 0 0 0 1056.358 924.915 Z"><title>6 长鼻犰狳 17.4h</title></path>
+<circle cx="1393.499" cy="539.912" r="3.5" fill="#F4EAD3"/>
+<text x="1400.611" y="531.52" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-49.723 1400.611 531.520)" dominant-baseline="middle">长鼻犰狳 17.4</text>
+<path id="M002" data-hours="17.0" data-diet="omni" fill="#F1CD70" d="M 1069.834 936.379 L 1405.760 566.307 A 774.800 774.800 0 0 1 1439.487 598.835 L 1081.804 947.924 A 275 275 0 0 0 1069.834 936.379 Z"><title>7 夜猴 17.0h</title></path>
+<circle cx="1422.870" cy="582.316" r="3.5" fill="#F4EAD3"/>
+<text x="1430.506" y="574.399" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-46.036 1430.506 574.399)" dominant-baseline="middle">夜猴 17.0</text>
+<path id="M070" data-hours="16.6" data-diet="herbi" fill="#98B8A5" d="M 1082.544 948.685 L 1433.124 609.161 A 763.040 763.040 0 0 1 1464.210 643.265 L 1093.748 960.977 A 275 275 0 0 0 1082.544 948.685 Z"><title>8 北极地松鼠 16.6h</title></path>
+<circle cx="1448.925" cy="625.978" r="3.5" fill="#F4EAD3"/>
+<text x="1457.055" y="618.568" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-42.349 1457.055 618.568)" dominant-baseline="middle">北极地松鼠 16.6</text>
+<path id="M072" data-hours="15.9" data-diet="herbi" fill="#98B8A5" d="M 1094.437 961.784 L 1450.450 658.842 A 742.460 742.460 0 0 1 1478.501 693.902 L 1104.827 974.770 A 275 275 0 0 0 1094.437 961.784 Z"><title>9 金背地松鼠 15.9h</title></path>
+<circle cx="1464.741" cy="676.160" r="3.5" fill="#F4EAD3"/>
+<text x="1473.33" y="669.288" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-38.663 1473.330 669.288)" dominant-baseline="middle">金背地松鼠 15.9</text>
+<path id="M051" data-hours="15.8" data-diet="carni" fill="#E9A57F" d="M 1105.463 975.620 L 1477.862 697.954 A 739.520 739.520 0 0 1 1503.499 734.600 L 1114.997 989.247 A 275 275 0 0 0 1105.463 975.620 Z"><title>10 虎 15.8h</title></path>
+<circle cx="1490.958" cy="716.084" r="3.5" fill="#F4EAD3"/>
+<text x="1499.971" y="709.778" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-34.976 1499.971 709.778)" dominant-baseline="middle">虎 15.8</text>
+<path id="M076" data-hours="15.8" data-diet="herbi" fill="#98B8A5" d="M 1115.577 990.136 L 1505.059 736.991 A 739.520 739.520 0 0 1 1528.287 775.210 L 1124.214 1004.348 A 275 275 0 0 0 1115.577 990.136 Z"><title>11 东部花栗鼠 15.8h</title></path>
+<circle cx="1516.962" cy="755.925" r="3.5" fill="#F4EAD3"/>
+<text x="1526.362" y="750.212" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-31.289 1526.362 750.212)" dominant-baseline="middle">东部花栗鼠 15.8</text>
+<path id="M078" data-hours="15.6" data-diet="omni" fill="#F1CD70" d="M 1124.736 1005.273 L 1524.564 780.577 A 733.640 733.640 0 0 1 1545.121 819.894 L 1132.442 1020.011 A 275 275 0 0 0 1124.736 1005.273 Z"><title>12 马岛猬 15.6h</title></path>
+<circle cx="1535.140" cy="800.080" r="3.5" fill="#F4EAD3"/>
+<text x="1544.888" y="794.983" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-27.602 1544.888 794.983)" dominant-baseline="middle">马岛猬 15.6</text>
+<path id="M004" data-hours="14.9" data-diet="omni" fill="#F1CD70" d="M 1132.903 1020.967 L 1527.800 831.353 A 713.060 713.060 0 0 1 1545.282 870.774 L 1139.645 1036.170 A 275 275 0 0 0 1132.903 1020.967 Z"><title>13 大短尾鼩 14.9h</title></path>
+<circle cx="1536.839" cy="850.932" r="3.5" fill="#F4EAD3"/>
+<text x="1546.895" y="846.472" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-23.916 1546.895 846.472)" dominant-baseline="middle">大短尾鼩 14.9</text>
+<path id="M027" data-hours="14.9" data-diet="herbi" fill="#98B8A5" d="M 1140.044 1037.154 L 1546.316 873.325 A 713.060 713.060 0 0 1 1561.227 913.788 L 1145.795 1052.759 A 275 275 0 0 0 1140.044 1037.154 Z"><title>14 西部花栗鼠 14.9h</title></path>
+<circle cx="1554.077" cy="893.444" r="3.5" fill="#F4EAD3"/>
+<text x="1564.399" y="889.64" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-20.229 1564.399 889.640)" dominant-baseline="middle">西部花栗鼠 14.9</text>
+<path id="M044" data-hours="14.6" data-diet="herbi" fill="#98B8A5" d="M 1146.130 1053.766 L 1553.720 919.166 A 704.240 704.240 0 0 1 1565.846 959.993 L 1150.865 1069.709 A 275 275 0 0 0 1146.130 1053.766 Z"><title>15 圆尾麝鼠 14.6h</title></path>
+<circle cx="1560.092" cy="939.488" r="3.5" fill="#F4EAD3"/>
+<text x="1570.637" y="936.356" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-16.542 1570.637 936.356)" dominant-baseline="middle">圆尾麝鼠 14.6</text>
+<path id="M047" data-hours="14.5" data-diet="carni" fill="#E9A57F" d="M 1151.134 1070.736 L 1563.691 963.364 A 701.300 701.300 0 0 1 1573.127 1004.712 L 1154.835 1086.950 A 275 275 0 0 0 1151.134 1070.736 Z"><title>16 北方蚱蜢鼠 14.5h</title></path>
+<circle cx="1568.722" cy="983.967" r="3.5" fill="#F4EAD3"/>
+<text x="1579.446" y="981.519" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-12.855 1579.446 981.519)" dominant-baseline="middle">北方蚱蜢鼠 14.5</text>
+<path id="M003" data-hours="14.4" data-diet="herbi" fill="#98B8A5" d="M 1155.037 1087.992 L 1570.757 1007.926 A 698.360 698.360 0 0 1 1577.487 1049.620 L 1157.687 1104.410 A 275 275 0 0 0 1155.037 1087.992 Z"><title>17 山河狸 14.4h</title></path>
+<circle cx="1574.437" cy="1028.722" r="3.5" fill="#F4EAD3"/>
+<text x="1585.297" y="1026.97" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-9.169 1585.297 1026.970)" dominant-baseline="middle">山河狸 14.4</text>
+<path id="M006" data-hours="14.4" data-diet="herbi" fill="#98B8A5" d="M 1157.823 1105.463 L 1577.831 1052.295 A 698.360 698.360 0 0 1 1581.865 1094.335 L 1159.411 1122.018 A 275 275 0 0 0 1157.823 1105.463 Z"><title>18 三趾树懒 14.4h</title></path>
+<circle cx="1580.166" cy="1073.284" r="3.5" fill="#F4EAD3"/>
+<text x="1591.116" y="1072.234" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-5.482 1591.116 1072.234)" dominant-baseline="middle">三趾树懒 14.4</text>
+<path id="M040" data-hours="14.3" data-diet="herbi" fill="#98B8A5" d="M 1159.479 1123.078 L 1579.102 1097.207 A 695.420 695.420 0 0 1 1580.420 1139.243 L 1160.000 1139.700 A 275 275 0 0 0 1159.479 1123.078 Z"><title>19 金黄仓鼠 14.3h</title></path>
+<circle cx="1580.079" cy="1118.215" r="3.5" fill="#F4EAD3"/>
+<text x="1591.073" y="1117.87" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(-1.795 1591.073 1117.870)" dominant-baseline="middle">金黄仓鼠 14.3</text>
+<path id="M039" data-hours="14.2" data-diet="herbi" fill="#98B8A5" d="M 1159.999 1140.762 L 1577.477 1141.919 A 692.480 692.480 0 0 1 1576.095 1183.775 L 1159.450 1157.384 A 275 275 0 0 0 1159.999 1140.762 Z"><title>20 蒙古沙鼠 14.2h</title></path>
+<circle cx="1577.103" cy="1162.857" r="3.5" fill="#F4EAD3"/>
+<text x="1588.097" y="1163.221" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(1.892 1588.097 1163.221)" dominant-baseline="middle">蒙古沙鼠 14.2</text>
+<path id="M071" data-hours="13.8" data-diet="herbi" fill="#98B8A5" d="M 1159.381 1158.443 L 1564.187 1185.654 A 680.720 680.720 0 0 1 1560.186 1226.626 L 1157.764 1174.996 A 275 275 0 0 0 1159.381 1158.443 Z"><title>21 十三纹地松鼠 13.8h</title></path>
+<circle cx="1562.496" cy="1206.170" r="3.5" fill="#F4EAD3"/>
+<text x="1573.444" y="1207.239" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(5.578 1573.444 1207.239)" dominant-baseline="middle">十三纹地松鼠 13.8</text>
+<path id="M058" data-hours="13.7" data-diet="NA" fill="#899E9D" d="M 1157.627 1176.048 L 1556.932 1228.847 A 677.780 677.780 0 0 1 1550.332 1269.301 L 1154.949 1192.462 A 275 275 0 0 0 1157.627 1176.048 Z"><title>22 袋貂 13.7h</title></path>
+<circle cx="1553.938" cy="1249.124" r="3.5" fill="#F4EAD3"/>
+<text x="1564.794" y="1250.895" fill="#899E9D" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(9.265 1564.794 1250.895)" dominant-baseline="middle">袋貂 13.7</text>
+<path id="M053" data-hours="13.5" data-diet="carni" fill="#E9A57F" d="M 1154.745 1193.504 L 1544.060 1270.725 A 671.900 671.900 0 0 1 1534.953 1310.325 L 1151.017 1209.712 A 275 275 0 0 0 1154.745 1193.504 Z"><title>23 狮 13.5h</title></path>
+<circle cx="1539.806" cy="1290.594" r="3.5" fill="#F4EAD3"/>
+<text x="1550.526" y="1293.059" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(12.952 1550.526 1293.059)" dominant-baseline="middle">狮 13.5</text>
+<path id="M064" data-hours="13.0" data-diet="herbi" fill="#98B8A5" d="M 1150.746 1210.738 L 1520.085 1309.052 A 657.200 657.200 0 0 1 1508.705 1347.132 L 1145.984 1226.673 A 275 275 0 0 0 1150.746 1210.738 Z"><title>24 实验大鼠 13.0h</title></path>
+<circle cx="1514.683" cy="1328.178" r="3.5" fill="#F4EAD3"/>
+<text x="1525.223" y="1331.328" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(16.639 1525.223 1331.328)" dominant-baseline="middle">实验大鼠 13.0</text>
+<path id="M041" data-hours="12.8" data-diet="herbi" fill="#98B8A5" d="M 1145.648 1227.680 L 1502.328 1347.664 A 651.320 651.320 0 0 1 1488.646 1384.601 L 1139.871 1243.275 A 275 275 0 0 0 1145.648 1227.680 Z"><title>25 田鼠 12.8h</title></path>
+<circle cx="1495.766" cy="1366.236" r="3.5" fill="#F4EAD3"/>
+<text x="1506.081" y="1370.057" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(20.325 1506.081 1370.057)" dominant-baseline="middle">田鼠 12.8</text>
+<path id="M073" data-hours="12.8" data-diet="NA" fill="#899E9D" d="M 1139.470 1244.258 L 1487.697 1386.929 A 651.320 651.320 0 0 1 1471.668 1422.910 L 1132.703 1259.450 A 275 275 0 0 0 1139.470 1244.258 Z"><title>26 麝鼩 12.8h</title></path>
+<circle cx="1479.955" cy="1405.041" r="3.5" fill="#F4EAD3"/>
+<text x="1490.003" y="1409.517" fill="#899E9D" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(24.012 1490.003 1409.517)" dominant-baseline="middle">麝鼩 12.8</text>
+<path id="M014" data-hours="12.5" data-diet="herbi" fill="#98B8A5" d="M 1132.240 1260.405 L 1462.642 1421.311 A 642.500 642.500 0 0 1 1444.581 1455.714 L 1124.509 1275.131 A 275 275 0 0 0 1132.240 1260.405 Z"><title>27 毛丝鼠 12.5h</title></path>
+<circle cx="1453.872" cy="1438.649" r="3.5" fill="#F4EAD3"/>
+<text x="1463.611" y="1443.762" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(27.699 1463.611 1443.762)" dominant-baseline="middle">毛丝鼠 12.5</text>
+<path id="M028" data-hours="12.5" data-diet="carni" fill="#E9A57F" d="M 1123.986 1276.054 L 1443.358 1457.872 A 642.500 642.500 0 0 1 1423.122 1491.043 L 1115.325 1290.252 A 275 275 0 0 0 1123.986 1276.054 Z"><title>28 家猫 12.5h</title></path>
+<circle cx="1433.491" cy="1474.610" r="3.5" fill="#F4EAD3"/>
+<text x="1442.881" y="1480.339" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(31.386 1442.881 1480.339)" dominant-baseline="middle">家猫 12.5</text>
+<path id="M042" data-hours="12.5" data-diet="herbi" fill="#98B8A5" d="M 1114.743 1291.140 L 1421.763 1493.117 A 642.500 642.500 0 0 1 1399.436 1524.918 L 1105.187 1304.751 A 275 275 0 0 0 1114.743 1291.140 Z"><title>29 家鼠 12.5h</title></path>
+<circle cx="1410.840" cy="1509.187" r="3.5" fill="#F4EAD3"/>
+<text x="1419.843" y="1515.507" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(35.072 1419.843 1515.507)" dominant-baseline="middle">家鼠 12.5</text>
+<path id="M082" data-hours="12.5" data-diet="carni" fill="#E9A57F" d="M 1104.549 1305.600 L 1397.946 1526.901 A 642.500 642.500 0 0 1 1373.620 1557.201 L 1094.137 1318.568 A 275 275 0 0 0 1104.549 1305.600 Z"><title>30 北极狐 12.5h</title></path>
+<circle cx="1386.012" cy="1542.235" r="3.5" fill="#F4EAD3"/>
+<text x="1394.59" y="1549.121" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(38.759 1394.590 1549.121)" dominant-baseline="middle">北极狐 12.5</text>
+<path id="M001" data-hours="12.1" data-diet="carni" fill="#E9A57F" d="M 1093.446 1319.374 L 1363.092 1551.413 A 630.740 630.740 0 0 1 1337.349 1579.561 L 1082.222 1331.647 A 275 275 0 0 0 1093.446 1319.374 Z"><title>31 猎豹 12.1h</title></path>
+<circle cx="1350.433" cy="1565.682" r="3.5" fill="#F4EAD3"/>
+<text x="1358.55" y="1573.105" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(42.446 1358.550 1573.105)" dominant-baseline="middle">猎豹 12.1</text>
+<path id="M057" data-hours="11.5" data-diet="NA" fill="#899E9D" d="M 1081.481 1332.407 L 1323.045 1568.962 A 613.100 613.100 0 0 1 1296.314 1594.656 L 1069.491 1343.932 A 275 275 0 0 0 1081.481 1332.407 Z"><title>32 鹿鼠 11.5h</title></path>
+<circle cx="1309.874" cy="1582.011" r="3.5" fill="#F4EAD3"/>
+<text x="1317.497" y="1589.942" fill="#899E9D" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(46.133 1317.497 1589.942)" dominant-baseline="middle">鹿鼠 11.5</text>
+<path id="M068" data-hours="11.3" data-diet="herbi" fill="#98B8A5" d="M 1068.702 1344.642 L 1290.628 1591.865 A 607.220 607.220 0 0 1 1262.571 1615.559 L 1055.996 1355.373 A 275 275 0 0 0 1068.702 1344.642 Z"><title>33 棉鼠 11.3h</title></path>
+<circle cx="1276.779" cy="1603.924" r="3.5" fill="#F4EAD3"/>
+<text x="1283.876" y="1612.328" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(49.819 1283.876 1612.328)" dominant-baseline="middle">棉鼠 11.3</text>
+<path id="M061" data-hours="11.1" data-diet="herbi" fill="#98B8A5" d="M 1055.163 1356.031 L 1257.094 1612.394 A 601.340 601.340 0 0 1 1227.858 1634.022 L 1041.793 1365.922 A 275 275 0 0 0 1055.163 1356.031 Z"><title>34 鼠袋鼠 11.1h</title></path>
+<circle cx="1242.640" cy="1623.429" r="3.5" fill="#F4EAD3"/>
+<text x="1249.182" y="1632.272" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(53.506 1249.182 1632.272)" dominant-baseline="middle">鼠袋鼠 11.1</text>
+<path id="M045" data-hours="11.0" data-diet="carni" fill="#E9A57F" d="M 1040.920 1366.526 L 1224.282 1632.920 A 598.400 598.400 0 0 1 1193.865 1652.528 L 1026.942 1375.537 A 275 275 0 0 0 1040.920 1366.526 Z"><title>35 懒猴 11.0h</title></path>
+<circle cx="1209.222" cy="1642.954" r="3.5" fill="#F4EAD3"/>
+<text x="1215.182" y="1652.2" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(57.193 1215.182 1652.200)" dominant-baseline="middle">懒猴 11.0</text>
+<path id="M056" data-hours="11.0" data-diet="omni" fill="#F1CD70" d="M 1026.031 1376.083 L 1191.884 1653.717 A 598.400 598.400 0 0 1 1160.270 1671.328 L 1011.503 1384.176 A 275 275 0 0 0 1026.031 1376.083 Z"><title>36 波托猴 11.0h</title></path>
+<circle cx="1176.210" cy="1662.761" r="3.5" fill="#F4EAD3"/>
+<text x="1181.563" y="1672.371" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(60.880 1181.563 1672.371)" dominant-baseline="middle">波托猴 11.0</text>
+<path id="M026" data-hours="10.9" data-diet="omni" fill="#F1CD70" d="M 1010.559 1384.663 L 1156.874 1669.771 A 595.460 595.460 0 0 1 1124.353 1685.236 L 995.540 1391.805 A 275 275 0 0 0 1010.559 1384.663 Z"><title>37 赤猴 10.9h</title></path>
+<circle cx="1140.730" cy="1677.750" r="3.5" fill="#F4EAD3"/>
+<text x="1145.455" y="1687.683" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(64.566 1145.455 1687.683)" dominant-baseline="middle">赤猴 10.9</text>
+<path id="M069" data-hours="10.6" data-diet="NA" fill="#899E9D" d="M 994.567 1392.230 L 1118.732 1678.067 A 586.640 586.640 0 0 1 1085.779 1691.211 L 979.120 1398.392 A 275 275 0 0 0 994.567 1392.230 Z"><title>38 鼹形鼠 10.6h</title></path>
+<circle cx="1102.355" cy="1684.888" r="3.5" fill="#F4EAD3"/>
+<text x="1106.431" y="1695.105" fill="#899E9D" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(68.253 1106.431 1695.105)" dominant-baseline="middle">鼹形鼠 10.6</text>
+<path id="M052" data-hours="10.4" data-diet="carni" fill="#E9A57F" d="M 978.121 1398.754 L 1081.659 1686.450 A 580.760 580.760 0 0 1 1048.267 1697.338 L 962.310 1403.909 A 275 275 0 0 0 978.121 1398.754 Z"><title>39 美洲豹 10.4h</title></path>
+<circle cx="1065.045" cy="1692.147" r="3.5" fill="#F4EAD3"/>
+<text x="1068.456" y="1702.605" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(71.940 1068.456 1702.605)" dominant-baseline="middle">美洲豹 10.4</text>
+<path id="M015" data-hours="10.3" data-diet="omni" fill="#F1CD70" d="M 961.290 1404.206 L 1045.299 1695.140 A 577.820 577.820 0 0 1 1011.448 1703.814 L 945.180 1408.334 A 275 275 0 0 0 961.290 1404.206 Z"><title>40 星鼻鼹 10.3h</title></path>
+<circle cx="1028.439" cy="1699.733" r="3.5" fill="#F4EAD3"/>
+<text x="1031.17" y="1710.389" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(75.627 1031.170 1710.389)" dominant-baseline="middle">星鼻鼹 10.3</text>
+<path id="M055" data-hours="10.3" data-diet="NA" fill="#899E9D" d="M 944.144 1408.565 L 1009.271 1704.298 A 577.820 577.820 0 0 1 974.933 1710.779 L 927.801 1411.649 A 275 275 0 0 0 944.144 1408.565 Z"><title>41 沙漠刺猬 10.3h</title></path>
+<circle cx="992.151" cy="1707.798" r="3.5" fill="#F4EAD3"/>
+<text x="994.19" y="1718.607" fill="#899E9D" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(79.313 994.190 1718.607)" dominant-baseline="middle">沙漠刺猬 10.3</text>
+<path id="M009" data-hours="10.1" data-diet="carni" fill="#E9A57F" d="M 926.752 1411.812 L 971.835 1705.310 A 571.940 571.940 0 0 1 937.505 1709.525 L 910.245 1413.839 A 275 275 0 0 0 926.752 1411.812 Z"><title>42 犬 10.1h</title></path>
+<circle cx="954.702" cy="1707.677" r="3.5" fill="#F4EAD3"/>
+<text x="956.043" y="1718.595" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(83.000 956.043 1718.595)" dominant-baseline="middle">犬 10.1</text>
+<path id="M025" data-hours="10.1" data-diet="omni" fill="#F1CD70" d="M 909.188 1413.934 L 935.306 1709.723 A 571.940 571.940 0 0 1 900.775 1711.722 L 892.585 1414.895 A 275 275 0 0 0 909.188 1413.934 Z"><title>43 欧洲刺猬 10.1h</title></path>
+<circle cx="918.055" cy="1710.984" r="3.5" fill="#F4EAD3"/>
+<text x="918.691" y="1721.966" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start" transform="rotate(86.687 918.691 1721.966)" dominant-baseline="middle">欧洲刺猬 10.1</text>
+<path id="M038" data-hours="10.1" data-diet="omni" fill="#F1CD70" d="M 891.523 1414.923 L 898.567 1711.779 A 571.940 571.940 0 0 1 863.980 1711.554 L 874.893 1414.814 A 275 275 0 0 0 891.523 1414.923 Z"><title>44 猕猴 10.1h</title></path>
+<circle cx="881.272" cy="1711.928" r="3.5" fill="#F4EAD3"/>
+<text x="881.2" y="1722.928" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(270.373 881.200 1722.928)" dominant-baseline="middle">猕猴 10.1</text>
+<path id="M013" data-hours="10.0" data-diet="omni" fill="#F1CD70" d="M 873.832 1414.773 L 861.892 1708.531 A 569.000 569.000 0 0 1 827.568 1706.094 L 857.243 1413.596 A 275 275 0 0 0 873.832 1414.773 Z"><title>45 绿猴 10.0h</title></path>
+<circle cx="844.712" cy="1707.572" r="3.5" fill="#F4EAD3"/>
+<text x="843.933" y="1718.544" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(274.060 843.933 1718.544)" dominant-baseline="middle">绿猴 10.0</text>
+<path id="M029" data-hours="9.8" data-diet="omni" fill="#F1CD70" d="M 856.187 1413.486 L 825.999 1700.021 A 563.120 563.120 0 0 1 792.255 1695.430 L 839.708 1411.245 A 275 275 0 0 0 856.187 1413.486 Z"><title>46 婴猴 9.8h</title></path>
+<circle cx="809.092" cy="1697.980" r="3.5" fill="#F4EAD3"/>
+<text x="807.609" y="1708.88" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(277.747 807.609 1708.880)" dominant-baseline="middle">婴猴 9.8</text>
+<path id="M083" data-hours="9.8" data-diet="carni" fill="#E9A57F" d="M 838.661 1411.068 L 790.111 1695.068 A 563.120 563.120 0 0 1 756.732 1688.317 L 822.360 1407.771 A 275 275 0 0 0 838.661 1411.068 Z"><title>47 赤狐 9.8h</title></path>
+<circle cx="773.370" cy="1691.945" r="3.5" fill="#F4EAD3"/>
+<text x="771.19" y="1702.726" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(281.434 771.190 1702.726)" dominant-baseline="middle">赤狐 9.8</text>
+<path id="M050" data-hours="9.7" data-diet="omni" fill="#F1CD70" d="M 821.327 1407.527 L 755.296 1684.957 A 560.180 560.180 0 0 1 722.592 1676.121 L 805.272 1403.189 A 275 275 0 0 0 821.327 1407.527 Z"><title>48 黑猩猩 9.7h</title></path>
+<circle cx="738.877" cy="1680.786" r="3.5" fill="#F4EAD3"/>
+<text x="736.008" y="1691.405" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(285.120 736.008 1691.405)" dominant-baseline="middle">黑猩猩 9.7</text>
+<path id="M066" data-hours="9.6" data-diet="omni" fill="#F1CD70" d="M 804.256 1402.879 L 721.386 1672.679 A 557.240 557.240 0 0 1 689.486 1661.815 L 788.513 1397.518 A 275 275 0 0 0 804.256 1402.879 Z"><title>49 松鼠猴 9.6h</title></path>
+<circle cx="705.354" cy="1667.488" r="3.5" fill="#F4EAD3"/>
+<text x="701.808" y="1677.901" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(288.807 701.808 1677.901)" dominant-baseline="middle">松鼠猴 9.6</text>
+<path id="M035" data-hours="9.5" data-diet="herbi" fill="#98B8A5" d="M 787.520 1397.143 L 688.515 1658.307 A 554.300 554.300 0 0 1 657.544 1645.482 L 772.154 1390.780 A 275 275 0 0 0 787.520 1397.143 Z"><title>50 獴狐猴 9.5h</title></path>
+<circle cx="672.932" cy="1652.129" r="3.5" fill="#F4EAD3"/>
+<text x="668.724" y="1662.292" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(292.494 668.724 1662.292)" dominant-baseline="middle">獴狐猴 9.5</text>
+<path id="M012" data-hours="9.4" data-diet="herbi" fill="#98B8A5" d="M 771.187 1390.343 L 656.811 1641.924 A 551.360 551.360 0 0 1 626.887 1627.212 L 756.262 1383.005 A 275 275 0 0 0 771.187 1390.343 Z"><title>51 豚鼠 9.4h</title></path>
+<circle cx="641.738" cy="1634.794" r="3.5" fill="#F4EAD3"/>
+<text x="636.885" y="1644.666" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(296.181 636.885 1644.666)" dominant-baseline="middle">豚鼠 9.4</text>
+<path id="M054" data-hours="9.4" data-diet="omni" fill="#F1CD70" d="M 755.325 1382.506 L 625.008 1626.212 A 551.360 551.360 0 0 1 596.093 1609.607 L 740.903 1374.224 A 275 275 0 0 0 755.325 1382.506 Z"><title>52 狒狒 9.4h</title></path>
+<circle cx="610.425" cy="1618.128" r="3.5" fill="#F4EAD3"/>
+<text x="604.947" y="1627.667" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(299.867 604.947 1627.667)" dominant-baseline="middle">狒狒 9.4</text>
+<path id="M017" data-hours="9.1" data-diet="omni" fill="#F1CD70" d="M 740.000 1373.666 L 598.933 1600.994 A 542.540 542.540 0 0 1 571.590 1582.858 L 726.140 1364.474 A 275 275 0 0 0 740.000 1373.666 Z"><title>53 小短尾鼩 9.1h</title></path>
+<circle cx="585.124" cy="1592.133" r="3.5" fill="#F4EAD3"/>
+<text x="579.044" y="1601.3" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(303.554 579.044 1601.300)" dominant-baseline="middle">小短尾鼩 9.1</text>
+<path id="M074" data-hours="9.1" data-diet="omni" fill="#F1CD70" d="M 725.275 1363.859 L 569.882 1581.645 A 542.540 542.540 0 0 1 543.762 1561.789 L 712.035 1353.794 A 275 275 0 0 0 725.275 1363.859 Z"><title>54 猪 9.1h</title></path>
+<circle cx="556.672" cy="1571.915" r="3.5" fill="#F4EAD3"/>
+<text x="550.015" y="1580.672" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(307.241 550.015 1580.672)" dominant-baseline="middle">猪 9.1</text>
+<path id="M079" data-hours="8.9" data-diet="omni" fill="#F1CD70" d="M 711.211 1353.125 L 545.852 1555.912 A 536.660 536.660 0 0 1 521.331 1534.650 L 698.646 1342.230 A 275 275 0 0 0 711.211 1353.125 Z"><title>55 树鼩 8.9h</title></path>
+<circle cx="533.431" cy="1545.466" r="3.5" fill="#F4EAD3"/>
+<text x="526.224" y="1553.777" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(310.928 526.224 1553.777)" dominant-baseline="middle">树鼩 8.9</text>
+<path id="M007" data-hours="8.7" data-diet="carni" fill="#E9A57F" d="M 697.866 1341.509 L 523.811 1528.935 A 530.780 530.780 0 0 1 500.961 1506.390 L 686.027 1329.829 A 275 275 0 0 0 697.866 1341.509 Z"><title>56 北方海狗 8.7h</title></path>
+<circle cx="512.216" cy="1517.835" r="3.5" fill="#F4EAD3"/>
+<text x="504.49" y="1525.665" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(314.614 504.490 1525.665)" dominant-baseline="middle">北方海狗 8.7</text>
+<path id="M065" data-hours="8.7" data-diet="omni" fill="#F1CD70" d="M 685.296 1329.059 L 499.550 1504.905 A 530.780 530.780 0 0 1 478.197 1480.938 L 674.233 1316.642 A 275 275 0 0 0 685.296 1329.059 Z"><title>57 非洲条纹鼠 8.7h</title></path>
+<circle cx="488.692" cy="1493.083" r="3.5" fill="#F4EAD3"/>
+<text x="480.479" y="1500.4" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(318.301 480.479 1500.400)" dominant-baseline="middle">非洲条纹鼠 8.7</text>
+<path id="M075" data-hours="8.6" data-diet="insecti" fill="#A1C4D7" d="M 673.553 1315.827 L 479.144 1477.485 A 527.840 527.840 0 0 1 459.486 1452.334 L 663.311 1302.723 A 275 275 0 0 0 673.553 1315.827 Z"><title>58 短吻针鼹 8.6h</title></path>
+<circle cx="469.125" cy="1465.058" r="3.5" fill="#F4EAD3"/>
+<text x="460.458" y="1471.832" fill="#A1C4D7" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(321.988 460.458 1471.832)" dominant-baseline="middle">短吻针鼹 8.6</text>
+<path id="M048" data-hours="8.4" data-diet="herbi" fill="#98B8A5" d="M 662.684 1301.866 L 463.037 1447.228 A 521.960 521.960 0 0 1 445.237 1421.159 L 653.306 1288.132 A 275 275 0 0 0 662.684 1301.866 Z"><title>59 兔 8.4h</title></path>
+<circle cx="453.940" cy="1434.328" r="3.5" fill="#F4EAD3"/>
+<text x="444.855" y="1440.531" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(325.675 444.855 1440.531)" dominant-baseline="middle">兔 8.4</text>
+<path id="M067" data-hours="8.4" data-diet="insecti" fill="#A1C4D7" d="M 652.736 1287.236 L 444.155 1419.460 A 521.960 521.960 0 0 1 428.068 1392.300 L 644.261 1272.927 A 275 275 0 0 0 652.736 1287.236 Z"><title>60 东部美洲鼹 8.4h</title></path>
+<circle cx="435.906" cy="1406.002" r="3.5" fill="#F4EAD3"/>
+<text x="426.442" y="1411.607" fill="#A1C4D7" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(329.361 426.442 1411.607)" dominant-baseline="middle">东部美洲鼹 8.4</text>
+<path id="M016" data-hours="8.3" data-diet="omni" fill="#F1CD70" d="M 643.749 1271.997 L 429.677 1389.123 A 519.020 519.020 0 0 1 415.450 1361.144 L 636.211 1257.172 A 275 275 0 0 0 643.749 1271.997 Z"><title>61 非洲巨颊囊鼠 8.3h</title></path>
+<circle cx="422.352" cy="1375.241" r="3.5" fill="#F4EAD3"/>
+<text x="412.546" y="1380.227" fill="#F1CD70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(333.048 412.546 1380.227)" dominant-baseline="middle">非洲巨颊囊鼠 8.3</text>
+<path id="M034" data-hours="8.0" data-diet="omni" fill="#F1CD70" d="M 635.761 1256.211 L 422.594 1355.602 A 510.200 510.200 0 0 1 410.406 1327.256 L 629.192 1240.932 A 275 275 0 0 0 635.761 1256.211 Z"><title>62 人类 8.0h</title></path>
+<circle cx="416.286" cy="1341.522" r="3.5" fill="#F4EAD3"/>
+<text x="406.18" y="1345.866" fill="#F4EAD3" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="19" text-anchor="end" transform="rotate(336.735 406.180 1345.866)" dominant-baseline="middle">人类 8.0</text>
+<circle cx="416.28567848164903" cy="1341.5215244175965" r="9" stroke="#F4EAD3" stroke-width="2.5" fill="none"/>
+<path id="M046" data-hours="7.7" data-diet="herbi" fill="#98B8A5" d="M 628.804 1239.944 L 417.904 1322.217 A 501.380 501.380 0 0 1 407.743 1293.649 L 623.231 1224.274 A 275 275 0 0 0 628.804 1239.944 Z"><title>63 八齿鼠 7.7h</title></path>
+<circle cx="412.608" cy="1308.010" r="3.5" fill="#F4EAD3"/>
+<text x="402.244" y="1311.696" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(340.422 402.244 1311.696)" dominant-baseline="middle">八齿鼠 7.7</text>
+<path id="M008" data-hours="7.0" data-diet="NA" fill="#899E9D" d="M 622.908 1223.263 L 426.768 1285.574 A 480.800 480.800 0 0 1 418.806 1257.609 L 618.354 1207.268 A 275 275 0 0 0 622.908 1223.263 Z"><title>64 黄昏鼠 7.0h</title></path>
+<circle cx="422.575" cy="1271.652" r="3.5" fill="#F4EAD3"/>
+<text x="411.996" y="1274.664" fill="#899E9D" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(344.108 411.996 1274.664)" dominant-baseline="middle">黄昏鼠 7.0</text>
+<path id="M033" data-hours="6.3" data-diet="herbi" fill="#98B8A5" d="M 618.096 1206.238 L 438.329 1250.851 A 460.220 460.220 0 0 1 432.446 1223.648 L 614.580 1189.983 A 275 275 0 0 0 618.096 1206.238 Z"><title>65 灰蹄兔 6.3h</title></path>
+<circle cx="435.182" cy="1237.294" r="3.5" fill="#F4EAD3"/>
+<text x="424.43" y="1239.619" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(347.795 424.430 1239.619)" dominant-baseline="middle">灰蹄兔 6.3</text>
+<path id="M081" data-hours="6.3" data-diet="carni" fill="#E9A57F" d="M 614.390 1188.938 L 432.126 1221.900 A 460.220 460.220 0 0 1 428.003 1194.375 L 611.926 1172.491 A 275 275 0 0 0 614.390 1188.938 Z"><title>66 獛属动物 6.3h</title></path>
+<circle cx="429.857" cy="1208.168" r="3.5" fill="#F4EAD3"/>
+<text x="418.978" y="1209.798" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(351.482 418.978 1209.798)" dominant-baseline="middle">獛属动物 6.3</text>
+<path id="M032" data-hours="6.2" data-diet="carni" fill="#E9A57F" d="M 611.803 1171.437 L 430.718 1192.274 A 457.280 457.280 0 0 1 428.389 1164.718 L 610.402 1154.865 A 275 275 0 0 0 611.803 1171.437 Z"><title>67 灰海豹 6.2h</title></path>
+<circle cx="429.345" cy="1178.513" r="3.5" fill="#F4EAD3"/>
+<text x="418.384" y="1179.44" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(355.169 418.384 1179.440)" dominant-baseline="middle">灰海豹 6.2</text>
+<path id="M060" data-hours="5.6" data-diet="carni" fill="#E9A57F" d="M 610.347 1153.804 L 445.914 1162.069 A 439.640 439.640 0 0 1 445.383 1135.487 L 610.014 1137.177 A 275 275 0 0 0 610.347 1153.804 Z"><title>68 普通鼠海豚 5.6h</title></path>
+<circle cx="445.448" cy="1148.782" r="3.5" fill="#F4EAD3"/>
+<text x="434.45" y="1149.002" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(358.855 434.450 1149.002)" dominant-baseline="middle">普通鼠海豚 5.6</text>
+<path id="M063" data-hours="5.4" data-diet="NA" fill="#899E9D" d="M 610.027 1136.115 L 451.283 1133.873 A 433.760 433.760 0 0 1 452.447 1107.666 L 610.765 1119.501 A 275 275 0 0 0 610.027 1136.115 Z"><title>69 岩蹄兔 5.4h</title></path>
+<circle cx="451.667" cy="1120.761" r="3.5" fill="#F4EAD3"/>
+<text x="440.678" y="1120.273" fill="#899E9D" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(362.542 440.678 1120.273)" dominant-baseline="middle">岩蹄兔 5.4</text>
+<path id="M011" data-hours="5.3" data-diet="herbi" fill="#98B8A5" d="M 610.846 1118.442 L 455.506 1106.227 A 430.820 430.820 0 0 1 458.333 1080.327 L 612.651 1101.910 A 275 275 0 0 0 610.846 1118.442 Z"><title>70 山羊 5.3h</title></path>
+<circle cx="456.723" cy="1093.256" r="3.5" fill="#F4EAD3"/>
+<text x="445.788" y="1092.062" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(366.229 445.788 1092.062)" dominant-baseline="middle">山羊 5.3</text>
+<path id="M019" data-hours="5.3" data-diet="herbi" fill="#98B8A5" d="M 612.800 1100.858 L 458.566 1078.680 A 430.820 430.820 0 0 1 463.053 1053.015 L 615.664 1084.476 A 275 275 0 0 0 612.800 1100.858 Z"><title>71 树蹄兔 5.3h</title></path>
+<circle cx="460.615" cy="1065.813" r="3.5" fill="#F4EAD3"/>
+<text x="449.78" y="1063.919" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(369.916 449.780 1063.919)" dominant-baseline="middle">树蹄兔 5.3</text>
+<path id="M080" data-hours="5.2" data-diet="carni" fill="#E9A57F" d="M 615.880 1083.436 L 466.269 1051.991 A 427.880 427.880 0 0 1 472.355 1026.841 L 619.791 1067.272 A 275 275 0 0 0 615.880 1083.436 Z"><title>72 宽吻海豚 5.2h</title></path>
+<circle cx="469.122" cy="1039.370" r="3.5" fill="#F4EAD3"/>
+<text x="458.43" y="1036.783" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(373.602 458.430 1036.783)" dominant-baseline="middle">宽吻海豚 5.2</text>
+<path id="M077" data-hours="4.4" data-diet="herbi" fill="#98B8A5" d="M 620.074 1066.249 L 495.453 1031.556 A 404.360 404.360 0 0 1 502.721 1008.207 L 625.017 1050.369 A 275 275 0 0 0 620.074 1066.249 Z"><title>73 巴西貘 4.4h</title></path>
+<circle cx="498.910" cy="1019.827" r="3.5" fill="#F4EAD3"/>
+<text x="488.407" y="1016.557" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(377.289 488.407 1016.557)" dominant-baseline="middle">巴西貘 4.4</text>
+<path id="M005" data-hours="4.0" data-diet="herbi" fill="#98B8A5" d="M 625.365 1049.366 L 514.335 1010.608 A 392.600 392.600 0 0 1 522.834 988.438 L 631.318 1033.837 A 275 275 0 0 0 625.365 1049.366 Z"><title>74 牛 4.0h</title></path>
+<circle cx="518.417" cy="999.459" r="3.5" fill="#F4EAD3"/>
+<text x="508.146" y="995.521" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(380.976 508.146 995.521)" dominant-baseline="middle">牛 4.0</text>
+<path id="M021" data-hours="3.9" data-diet="herbi" fill="#98B8A5" d="M 631.730 1032.859 L 526.130 988.187 A 389.660 389.660 0 0 1 535.963 966.771 L 638.669 1017.745 A 275 275 0 0 0 631.730 1032.859 Z"><title>75 亚洲象 3.9h</title></path>
+<circle cx="530.885" cy="977.405" r="3.5" fill="#F4EAD3"/>
+<text x="520.888" y="972.815" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(384.663 520.888 972.815)" dominant-baseline="middle">亚洲象 3.9</text>
+<path id="M049" data-hours="3.8" data-diet="herbi" fill="#98B8A5" d="M 639.143 1016.795 L 539.263 966.742 A 386.720 386.720 0 0 1 550.368 946.160 L 647.040 1002.159 A 275 275 0 0 0 639.143 1016.795 Z"><title>76 绵羊 3.8h</title></path>
+<circle cx="544.660" cy="956.367" r="3.5" fill="#F4EAD3"/>
+<text x="534.979" y="951.144" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(388.349 534.979 951.144)" dominant-baseline="middle">绵羊 3.8</text>
+<path id="M059" data-hours="3.5" data-diet="carni" fill="#E9A57F" d="M 647.574 1001.241 L 558.734 949.320 A 377.900 377.900 0 0 1 570.857 929.946 L 656.396 987.143 A 275 275 0 0 0 647.574 1001.241 Z"><title>77 里海海豹 3.5h</title></path>
+<circle cx="564.649" cy="939.541" r="3.5" fill="#F4EAD3"/>
+<text x="555.324" y="933.706" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(392.036 555.324 933.706)" dominant-baseline="middle">里海海豹 3.5</text>
+<path id="M036" data-hours="3.3" data-diet="herbi" fill="#98B8A5" d="M 656.988 986.261 L 576.546 932.022 A 372.020 372.020 0 0 1 589.682 913.757 L 666.698 972.759 A 275 275 0 0 0 656.988 986.261 Z"><title>78 非洲象 3.3h</title></path>
+<circle cx="582.975" cy="922.790" r="3.5" fill="#F4EAD3"/>
+<text x="574.045" y="916.368" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(395.723 574.045 916.368)" dominant-baseline="middle">非洲象 3.3</text>
+<path id="M024" data-hours="3.1" data-diet="herbi" fill="#98B8A5" d="M 667.346 971.918 L 595.211 916.212 A 366.140 366.140 0 0 1 609.269 899.104 L 677.904 959.068 A 275 275 0 0 0 667.346 971.918 Z"><title>79 驴 3.1h</title></path>
+<circle cx="602.110" cy="907.552" r="3.5" fill="#F4EAD3"/>
+<text x="593.612" y="900.569" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(399.410 593.612 900.569)" dominant-baseline="middle">驴 3.1</text>
+<path id="M010" data-hours="3.0" data-diet="herbi" fill="#98B8A5" d="M 678.604 958.270 L 612.407 899.985 A 363.200 363.200 0 0 1 627.414 883.946 L 689.967 946.126 A 275 275 0 0 0 678.604 958.270 Z"><title>80 狍 3.0h</title></path>
+<circle cx="619.789" cy="891.852" r="3.5" fill="#F4EAD3"/>
+<text x="611.757" y="884.336" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(403.096 611.757 884.336)" dominant-baseline="middle">狍 3.0</text>
+<path id="M023" data-hours="2.9" data-diet="herbi" fill="#98B8A5" d="M 690.717 945.375 L 630.482 885.034 A 360.260 360.260 0 0 1 646.359 870.115 L 702.837 933.987 A 275 275 0 0 0 690.717 945.375 Z"><title>81 马 2.9h</title></path>
+<circle cx="638.308" cy="877.454" r="3.5" fill="#F4EAD3"/>
+<text x="630.775" y="869.438" fill="#98B8A5" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(406.783 630.775 869.438)" dominant-baseline="middle">马 2.9</text>
+<path id="M031" data-hours="2.7" data-diet="carni" fill="#E9A57F" d="M 703.633 933.285 L 651.281 873.616 A 354.380 354.380 0 0 1 667.811 859.975 L 716.461 922.700 A 275 275 0 0 0 703.633 933.285 Z"><title>82 领航鲸 2.7h</title></path>
+<circle cx="659.443" cy="866.670" r="3.5" fill="#F4EAD3"/>
+<text x="652.442" y="858.186" fill="#E9A57F" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="end" transform="rotate(410.470 652.442 858.186)" dominant-baseline="middle">领航鲸 2.7</text>
+<path id="M030" data-hours="1.9" data-diet="herbi" fill="#98B8A5" d="M 717.301 922.051 L 683.237 877.779 A 330.860 330.860 0 0 1 699.456 866.062 L 730.782 912.312 A 275 275 0 0 0 717.301 922.051 Z"><title>83 长颈鹿 1.9h</title></path>
+<circle cx="691.258" cy="871.798" r="3.5" fill="#F4EAD3"/>
+<text x="684.817" y="862.881" fill="#F4EAD3" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="19" text-anchor="end" transform="rotate(414.157 684.817 862.881)" dominant-baseline="middle">长颈鹿 1.9</text>
+<circle cx="691.2578164988595" cy="871.7980128108474" r="9" stroke="#F4EAD3" stroke-width="2.5" fill="none"/>
+<path d="M 1083.971 593.332 A 581.7518072289156 581.7518072289156 0 1 1 1083.051 1687.002" stroke="#F4EAD3" stroke-width="2.5" fill="none" stroke-dasharray="8 6"/>
+<circle cx="885" cy="1140" r="275" fill="#203D40" stroke="#B2C4BE" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="89" cy="492" r="8" fill="#98B8A5"/>
+<circle cx="252" cy="492" r="8" fill="#E9A57F"/>
+<circle cx="415" cy="492" r="8" fill="#F1CD70"/>
+<circle cx="578" cy="492" r="8" fill="#A1C4D7"/>
+<circle cx="741" cy="492" r="8" fill="#899E9D"/>
+</svg>
