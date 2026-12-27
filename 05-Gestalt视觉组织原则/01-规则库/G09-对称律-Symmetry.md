@@ -47,7 +47,7 @@
 
 ### [CASE-G09-02｜Airbnb标志的平衡对称构形](../02-案例库/CASE-G09-02/分析.md)
 
-![CASE-G09-02｜Airbnb标志的平衡对称构形](https://www.gestaltprinciples.com/_next/image?q=75&url=%2Fexamples%2Fsymmetry%2Fairbnb-logo.png&w=3840)
+![CASE-G09-02｜Airbnb标志的平衡对称构形](../02-案例库/CASE-G09-02/图版预览.jpg)
 
 沿顶点和下方交叉点想象一条竖轴，左右弧线形成平衡。这里观察视觉对称，不推算精确几何比例。
 

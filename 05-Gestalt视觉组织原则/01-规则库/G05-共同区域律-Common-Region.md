@@ -47,7 +47,7 @@
 
 ### [CASE-G05-02｜纽约时报食谱卡片](../02-案例库/CASE-G05-02/分析.md)
 
-![CASE-G05-02｜纽约时报食谱卡片](https://www.gestaltprinciples.com/_next/image?q=75&url=%2Fexamples%2Fcommonregion%2Fnyt-recipe.png&w=3840)
+![CASE-G05-02｜纽约时报食谱卡片](../02-案例库/CASE-G05-02/图版预览.jpg)
 
 同一边框内的照片、菜名、作者与时间属于一份食谱。把相邻两张卡片放在一起，边界比行对齐更能说明归属。
 

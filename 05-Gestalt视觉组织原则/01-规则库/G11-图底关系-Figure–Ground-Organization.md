@@ -47,7 +47,7 @@
 
 ### [CASE-G11-02｜Airbnb登录弹窗覆盖页面内容](../02-案例库/CASE-G11-02/分析.md)
 
-![CASE-G11-02｜Airbnb登录弹窗覆盖页面内容](https://www.gestaltprinciples.com/_next/image?q=75&url=%2Fexamples%2Ffigureground%2Fairbnb-modal.png&w=3840)
+![CASE-G11-02｜Airbnb登录弹窗覆盖页面内容](../02-案例库/CASE-G11-02/图版预览.jpg)
 
 弹窗变亮，房源页面整体变暗。比较同一张截图内前后两层的对比度，就能判断当前操作区域。
 

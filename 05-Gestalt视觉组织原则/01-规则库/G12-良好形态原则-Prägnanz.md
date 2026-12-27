@@ -47,7 +47,7 @@
 
 ### [CASE-G12-02｜销售人员销售额降序柱状图](../02-案例库/CASE-G12-02/分析.md)
 
-![CASE-G12-02｜销售人员销售额降序柱状图](https://pressbooks.palni.org/leveragingdatavisualizationtocommunicateeffectively/wp-content/uploads/sites/54/2025/04/image15.png)
+![CASE-G12-02｜销售人员销售额降序柱状图](../02-案例库/CASE-G12-02/图版预览.jpg)
 
 左右两图使用相同销售记录。右图按销售额降序排列，最长与最短的柱分别位于首尾。
 

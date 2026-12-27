@@ -39,7 +39,7 @@
 
 ### [CASE-G10-01｜Parallel Coordinates多维地理数据可视化](../02-案例库/CASE-G10-01/分析.md)
 
-![CASE-G10-01｜Parallel Coordinates多维地理数据可视化](https://www.vis.uni-stuttgart.de/img/forschung/informationsvisualisierung_und_visual_analytics/d4f332ac59.jpg)
+![CASE-G10-01｜Parallel Coordinates多维地理数据可视化](../02-案例库/CASE-G10-01/图版预览.jpg)
 
 五条平行轴代表五个变量。沿实线逐轴读同一条记录。配图取自大学的编码说明，地理应用另见文献。
 

@@ -47,7 +47,7 @@
 
 ### [CASE-G08-02｜IBM条纹字标](../02-案例库/CASE-G08-02/分析.md)
 
-![CASE-G08-02｜IBM条纹字标](https://www.gestaltprinciples.com/_next/image?q=75&url=%2Fexamples%2Fclosure%2Fibm-logo.png&w=3840)
+![CASE-G08-02｜IBM条纹字标](../02-案例库/CASE-G08-02/图版预览.jpg)
 
 横向白缝切断笔画，字母外缘仍可辨认。遮掉一部分条纹，观察 B 的两个弧形还能否被补全。
 
