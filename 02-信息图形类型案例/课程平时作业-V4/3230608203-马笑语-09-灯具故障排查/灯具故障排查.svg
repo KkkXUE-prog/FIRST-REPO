@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+
+<svg width="418.6" height="468" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<!-- Generated at Fri Aug 18 14:02:05 2006 by:
+  Graph::Easy v0.47
+  Graph::Easy::As_svg v0.19
+-->
+
+<title>Untitled graph</title>
+<defs>
+ <!-- open arrow head -->
+ <g id="ah" stroke-linecap="round" stroke-width="1">
+  <line x1="-8" y1="-4" x2="1" y2="0" />
+  <line x1="1" y1="0" x2="-8" y2="4" />
+ </g>
+
+ <!-- class definitions -->
+ <style type="text/css"><![CDATA[
+ .edge {
+  fill: inherit;
+  font-family: monospaced, courier-new, courier, sans-serif;
+  stroke: black;
+ }
+ .node, .node-action, .node-question, .node-start {
+  text-anchor: middle;
+  colorscheme: inherit;
+  fill: white;
+ }
+ .node-action {
+  fill: #8bef91;
+ }
+ .node-question {
+  fill: #ffff8a;
+ }
+ .node-start {
+  fill: #ffbfc9;
+ }
+ .edge {
+  text-anchor: middle;
+  font-size: 13px;
+ }
+ ]]></style>
+</defs>
+
+<!-- graph background with border (mainly for printing) -->
+<rect x="0" y="0" width="426.6" height="476" fill="white" stroke="none" />
+
+<g class="edge">
+ <!-- from Bulb\n burned out? to Replace bulb -->
+ <!-- horizontal -->
+ <line x1="213.16" y1="296.5" x2="261.44" y2="296.5" stroke="#000000" stroke-width="1" />
+ <use stroke="#000000" xlink:href="#ah" x="262.44" y="296.5"/>
+ <text x="233" y="251" fill="#000000" stroke="none">Yes</text>
+</g>
+
+<g class="edge">
+ <!-- from Lamp\n plugged in? to Bulb\n burned out? -->
+ <!-- vertical -->
+ <line x1="107.5" y1="208" x2="107.5" y2="227.8" stroke="#000000" stroke-width="1" />
+ <use stroke="#000000" xlink:href="#ah" transform="translate(107.5 228.8)rotate(90)"/>
+</g>
+
+<g class="edge">
+ <!-- from Lamp\n plugged in? to Plug in lamp -->
+ <!-- horizontal -->
+ <line x1="213.16" y1="138" x2="261.44" y2="138" stroke="#000000" stroke-width="1" />
+ <use stroke="#000000" xlink:href="#ah" x="262.44" y="138"/>
+ <text x="233" y="95" fill="#000000" stroke="none">No</text>
+</g>
+
+<g class="edge">
+ <!-- from Bulb\n burned out? to Buy new lamp -->
+ <!-- vertical -->
+ <line x1="107.5" y1="369" x2="107.5" y2="417.6" stroke="#000000" stroke-width="1" />
+ <use stroke="#000000" xlink:href="#ah" transform="translate(107.5 418.6)rotate(90)"/>
+ <text x="123" y="396" fill="#000000" stroke="none" text-align="left">No</text>
+</g>
+
+<g class="edge">
+ <!-- from Lamp doesn't work to Lamp\n plugged in? -->
+ <!-- vertical -->
+ <line x1="107.5" y1="52" x2="107.5" y2="71.8" stroke="#000000" stroke-width="1" />
+ <use stroke="#000000" xlink:href="#ah" transform="translate(107.5 72.8)rotate(90)"/>
+</g>
+
+<g class="node-start">
+ <!-- Lamp doesn't work, rounded -->
+ <rect fill="#ffbfc9" height="35" rx="15" ry="15" stroke="#000000" width="198" x="8.5"
+   y="8.5" />
+ <text x="108" y="32" fill="#000000">Lamp doesn't work</text>
+</g>
+
+<g class="node-question">
+ <!-- Lamp\n plugged in?, diamond -->
+ <polygon points="8.67,138, 107.5,76.5, 206.33,138, 107.5,199.5" stroke-linecap="round" fill="#ffff8a" stroke="#000000" />
+ <text x="108" y="136" fill="#000000">
+  <tspan x="108" y="134">Lamp</tspan>
+  <tspan x="108" y="152">plugged in?</tspan>
+ </text>
+</g>
+
+<g class="node-action">
+ <!-- Plug in lamp, rounded -->
+ <rect fill="#8bef91" height="123" rx="15" ry="15" stroke="#000000" width="142" x="269.1"
+   y="76.5" />
+ <text x="340" y="144" fill="#000000">Plug in lamp</text>
+</g>
+
+<g class="node-question">
+ <!-- Bulb\n burned out?, diamond -->
+ <polygon points="8.67,296.5, 107.5,232.5, 206.33,296.5, 107.5,360.5" stroke-linecap="round" fill="#ffff8a" stroke="#000000" />
+ <text x="108" y="294" fill="#000000">
+  <tspan x="108" y="292">Bulb</tspan>
+  <tspan x="108" y="310">burned out?</tspan>
+ </text>
+</g>
+
+<g class="node-action">
+ <!-- Replace bulb, rounded -->
+ <rect fill="#8bef91" height="128" rx="15" ry="15" stroke="#000000" width="142" x="269.1"
+   y="232.5" />
+ <text x="340" y="302" fill="#000000">Replace bulb</text>
+</g>
+
+<g class="node-action">
+ <!-- Buy new lamp, rounded -->
+ <rect fill="#8bef91" height="35" rx="15" ry="15" stroke="#000000" width="198" x="8.5"
+   y="425.5" />
+ <text x="108" y="449" fill="#000000">Buy new lamp</text>
+</g>
+
+</svg>
